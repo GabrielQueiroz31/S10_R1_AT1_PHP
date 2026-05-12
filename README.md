@@ -81,11 +81,33 @@ setcookie('tema', $tema, time() + (86400 * 30));
 
 # Navegação
 
-O sistema possui navegação entre páginas:
+O sistema possui navegação entre páginas utilizando botões e links.
+
+### Páginas do sistema
 
 - `index.php`
 - `perfil.php`
 - `tema.php`
+
+### Funcionalidades da navegação
+
+- Botão para acessar o perfil
+- Botão para voltar ao formulário
+- Navegação entre temas claro e escuro
+
+### Exemplo
+
+```php
+<a class="btn" href="perfil.php">
+    Ir para o Perfil
+</a>
+```
+
+```php
+<a class="btn" href="index.php">
+    Voltar
+</a>
+```
 
 ---
 
