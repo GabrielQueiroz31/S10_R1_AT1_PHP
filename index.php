@@ -30,16 +30,22 @@ $tema = $_COOKIE['tema'] ?? 'claro';
     <p>Sistema de contato</p>
 
     <form method="POST">
-        <input type="text" name="nome" placeholder="Seu nome" required>
 
-        <input type="email" name="email" placeholder="Seu email" required>
+    <input type="text" name="nome" placeholder="Seu nome" required>
 
-        <textarea name="mensagem" placeholder="Digite sua mensagem" required></textarea>
+    <input type="email" name="email" placeholder="Seu email" required>
 
-        <button type="submit">Enviar</button>
-    </form>
+    <textarea name="mensagem" placeholder="Digite sua mensagem" required></textarea>
 
-    <?php include 'footer.php'; ?>
+    <button type="submit">
+        Enviar
+    </button>
+
+</form>
+
+<a class="btn" href="perfil.php">
+    Ir para os dados enviados
+</a>
 
 </div>
 

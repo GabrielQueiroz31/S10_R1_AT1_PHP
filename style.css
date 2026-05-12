@@ -182,3 +182,24 @@ button:hover,
 .escuro-btn:hover {
     background: #000;
 }
+
+.btn {
+    display: block;
+
+    margin-top: 15px;
+
+    padding: 12px;
+
+    background: #007bff;
+    color: white;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
